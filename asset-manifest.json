@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/requirement-templates/static/css/main.3fe1c739.css",
+    "main.js": "/requirement-templates/static/js/main.04a055f3.js",
+    "static/js/389.0b9a836a.chunk.js": "/requirement-templates/static/js/389.0b9a836a.chunk.js",
+    "static/js/857.35b1eb8e.chunk.js": "/requirement-templates/static/js/857.35b1eb8e.chunk.js",
+    "static/js/453.640053fc.chunk.js": "/requirement-templates/static/js/453.640053fc.chunk.js",
+    "static/js/239.161e117b.chunk.js": "/requirement-templates/static/js/239.161e117b.chunk.js",
+    "static/js/977.190ecd6d.chunk.js": "/requirement-templates/static/js/977.190ecd6d.chunk.js",
+    "static/js/455.6888030d.chunk.js": "/requirement-templates/static/js/455.6888030d.chunk.js",
+    "index.html": "/requirement-templates/index.html",
+    "main.3fe1c739.css.map": "/requirement-templates/static/css/main.3fe1c739.css.map",
+    "main.04a055f3.js.map": "/requirement-templates/static/js/main.04a055f3.js.map",
+    "389.0b9a836a.chunk.js.map": "/requirement-templates/static/js/389.0b9a836a.chunk.js.map",
+    "857.35b1eb8e.chunk.js.map": "/requirement-templates/static/js/857.35b1eb8e.chunk.js.map",
+    "453.640053fc.chunk.js.map": "/requirement-templates/static/js/453.640053fc.chunk.js.map",
+    "239.161e117b.chunk.js.map": "/requirement-templates/static/js/239.161e117b.chunk.js.map",
+    "977.190ecd6d.chunk.js.map": "/requirement-templates/static/js/977.190ecd6d.chunk.js.map",
+    "455.6888030d.chunk.js.map": "/requirement-templates/static/js/455.6888030d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3fe1c739.css",
+    "static/js/main.04a055f3.js"
+  ]
+}
